@@ -11,7 +11,7 @@ Official implementation of ["UniverSeg: Universal Medical Image Segmentation"](h
 [Tianyu Ma](https://www.linkedin.com/in/tianyu-ma-472219174/),
 [Mert R. Sabuncu](https://sabuncu.engineering.cornell.edu/),
 [John Guttag](https://people.csail.mit.edu/guttag/),
-[Adrian V. Dalca](http://www.mit.edu/~adalca/),  
+[Adrian V. Dalca](https://adalca.github.io/),  
  \*denotes equal contribution
 
  
